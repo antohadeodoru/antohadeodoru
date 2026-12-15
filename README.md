@@ -1,8 +1,47 @@
-### Active Projects & Contributions
 
-- **[JARVIS-Assistant](https://github.com/Arrmann/JARVIS-Assistant)** — *QA & Product Contributor*  
-  A collaborative pet project. JARVIS is a Windows desktop voice assistant project. The intended product combines speech input/output, natural-language command handling, optional LLM reasoning and function calling, browser automation, Windows integrations, a desktop UI, and persistent settings.  
-  **My focus:** Led quality assurance and bug tracking, designed new product features, structured project workflows.
-- **[Project "X"](https://github.com/mti-englishgroup/MVP)** — *QA & Data/Integration Contributor*  
-  A collaborative pet project. Web platform for intelligent transformation of communications and Code Review comments using an ML model (Project “X”)  
-  **My focus:** Executed quality assurance and API testing, integrated backend REST APIs with the frontend, curated and structured training datasets, and conducted literature reviews to guide feature implementation.
+# QA Portfolio & Showcase
+
+[![Playwright UI Tests](https://github.com/antohadeodoru/qa-showcase/actions/workflows/playwright.yml/badge.svg)](https://github.com/antohadeodoru/qa-showcase/actions/workflows/playwright.yml)
+
+A practical QA portfolio demonstrating manual testing, test automation, defect reporting, and continuous integration on a real-world web application.
+
+## Technology Stack
+
+- **Programming Language:** Python
+- **Test Framework:** pytest
+- **UI Automation:** Playwright
+- **CI:** GitHub Actions
+- **Version Control:** Git & GitHub
+- **Testing Tools:** Chrome DevTools
+
+## Projects
+
+### Bars Billiard Club
+
+**Target:** [bars-billiard-saratov.ru](https://bars-billiard-saratov.ru/)
+
+Manual exploratory testing and automated functional testing of a commercial website.
+
+| Testing Artifacts | Count |
+|---|---:|
+| Bug Reports | 5 |
+| Enhancement Proposals | 5 |
+| Automated UI Tests | 21 |
+
+### Automation Features
+
+- Data-driven testing with pytest parametrization
+- Reusable custom fixtures
+- Centralized environment configuration
+- CSS and accessibility-based locators
+- UI state transition verification
+- Automated test execution via GitHub Actions
+- Pinned Python dependencies
+
+### Project Artifacts
+
+- [Project Documentation](./bars-billiard-qa/README.md)
+- [Bug Reports](./bars-billiard-qa/BUG_REPORTS.md)
+- [Enhancement Proposals](./bars-billiard-qa/ENHANCEMENTS.md)
+- [Automated Test Suite](./bars-billiard-qa/automation/tests/)
+- [CI Workflow](./.github/workflows/playwright.yml)
